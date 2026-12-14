@@ -6,5 +6,12 @@
     <description>포랩 재활운동센터의 재활운동 정보, 프로그램 및 센터 소식</description>
     <language>ko</language>
     <atom:link href="https://forlab2017.github.io/FOR_LAB/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>발목 재활 실제 임상 케이스</title>
+      <link>https://forlab2017.github.io/FOR_LAB/insight/ankle-rehabilitation-case.html</link>
+      <guid isPermaLink="true">https://forlab2017.github.io/FOR_LAB/insight/ankle-rehabilitation-case.html</guid>
+      <description>계단에서 넘어진 뒤 발목 통증과 부종을 겪은 회원의 평가와 발목 움직임 재인지 교육, 안정화 운동 과정을 소개합니다.</description>
+      <pubDate>Tue, 24 Mar 2026 00:00:00 +0900</pubDate>
+    </item>
   </channel>
 </rss>
